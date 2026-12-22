@@ -1,0 +1,25 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val FlixoraBackground = Color(0xFF080808)
+val FlixoraSurface = Color(0xFF141414)
+val FlixoraPanel = Color(0xFF191919)
+val FlixoraPanelElevated = Color(0xFF232323)
+val FlixoraAccent = Color(0xFFFFFFFF)
+val FlixoraMainText = Color(0xFFFFFFFF)
+val FlixoraMutedText = Color(0xFF9A9A9A)
+val FlixoraNavPanel = Color(0xFF181818)
+val FlixoraGold = Color(0xFFD6AD45)
+val FlixoraGoldLight = Color(0xFFF2CF75)
+val FlixoraGoldBright = Color(0xFFFFD76A)
+val FlixoraGoldCream = Color(0xFFFFF3C4)
+val FlixoraGoldDeep = Color(0xFFB8860B)
+val FlixoraGoldDark = Color(0xFF8C6417)
+val FlixoraNavInactive = Color(0x99FFFFFF)
+val FlixoraNavDivider = Color(0x1AFFFFFF)
+val FlixoraOfflineSurface = Color(0xFF19150B)
+val FlixoraOfflineText = Color(0xFFBDB5A2)
+val FlixoraError = Color(0xFFFF8A80)
+val FlixoraWarning = Color(0xFFFFC857)
+val FlixoraSuccess = Color(0xFF7BE495)
